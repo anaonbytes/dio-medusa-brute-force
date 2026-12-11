@@ -1,0 +1,9 @@
+# Arquivos de saída gerados durante o laboratório
+resultado-spray.txt
+enum4_output.txt
+
+# Sistema e editores
+.DS_Store
+Thumbs.db
+*~
+*.swp
